@@ -44,3 +44,69 @@ export const skuItems: SkuItem[] = [
     lastTxn: "01/05",
   },
 ]
+
+// ===== Dashboard cảnh báo tồn kho (Trưởng vùng) =====
+export type StoreAlert = {
+  id: string
+  store: string
+  area: string
+  topSku: string
+  onHand: number
+  safetyStock: number
+  status: "out" | "low"
+  updatedAgo: string
+}
+
+// Danh sách cửa hàng đang hết hàng hoặc dưới ngưỡng an toàn
+export const storeAlerts: StoreAlert[] = [
+  {
+    id: "s1",
+    store: "Tạp hóa Minh Tâm",
+    area: "Q.7, TP.HCM",
+    topSku: "NVV-330-LON",
+    onHand: 0,
+    safetyStock: 20,
+    status: "out",
+    updatedAgo: "5 phút trước",
+  },
+  {
+    id: "s2",
+    store: "Siêu thị mini An Phú",
+    area: "TP. Thủ Đức",
+    topSku: "NVV-500-CHAI",
+    onHand: 3,
+    safetyStock: 15,
+    status: "low",
+    updatedAgo: "12 phút trước",
+  },
+  {
+    id: "s3",
+    store: "Cửa hàng Bách Hóa Sài Gòn",
+    area: "Q.1, TP.HCM",
+    topSku: "NVV-1L-CHAI",
+    onHand: 0,
+    safetyStock: 10,
+    status: "out",
+    updatedAgo: "8 phút trước",
+  },
+  {
+    id: "s4",
+    store: "Tạp hóa Bà Năm",
+    area: "Bình Dương",
+    topSku: "NVV-ZERO-330",
+    onHand: 4,
+    safetyStock: 18,
+    status: "low",
+    updatedAgo: "20 phút trước",
+  },
+  {
+    id: "s5",
+    store: "Siêu thị Hòa Bình",
+    area: "Đồng Nai",
+    topSku: "NVV-GIFT-SET",
+    onHand: 1,
+    safetyStock: 12,
+    status: "low",
+    updatedAgo: "32 phút trước",
+  },
+]
